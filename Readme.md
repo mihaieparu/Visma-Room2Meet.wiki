@@ -33,3 +33,11 @@ In the future, I want to make a different application for the meeting rooms, in 
 
 ####Logs & misc
 I have made a logging system based on normal and custom exceptions. The logs are saved in the database, and then can be queried in order to see which were the problems encountered by the users.
+
+##Authentication
+* Administrator: **admin@visma.ro**
+* Executive user: **executive@visma.ro**
+* TeamLeader user: **teamleader@visma.ro**
+* Employee: **employee@visma.ro**
+
+For all the users, the password is **CODEFORCASH**
